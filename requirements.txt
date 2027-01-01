@@ -1,0 +1,15 @@
+numpy
+pandas
+opencv-python
+Pillow
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+torchaudio
+librosa
+soundfile
+tqdm
+streamlit
+facenet-pytorch

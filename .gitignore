@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Datasets
+datasets/
+
+# Model checkpoints and backups
+saved_models/
+*.pth
+*.pt
+*.ckpt
+
+# Results and generated files
+results/
+*.log
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
