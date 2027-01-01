@@ -6,7 +6,9 @@ DEEPTRACE is a deep learning-based media forensics project designed to identify 
 It provides an interactive web application built with Streamlit, allowing users to upload media files and receive AI-based REAL or FAKE predictions.
 
 ---
+## 🖥️ Application Preview
 
+![DEEPTRACE Dashboard](screenshots/dashboard.png)
 ## 🚀 Features
 
 ### 🎧 Audio Deepfake Detection
